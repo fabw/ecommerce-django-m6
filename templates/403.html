@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Acceso denegado{% endblock %}
+
+{% block content %}
+    <h2>Acceso denegado</h2>
+
+    <p>No tienes permisos suficientes para acceder al panel administrativo.</p>
+
+    <p>
+        Esta sección está reservada para usuarios administradores o staff.
+    </p>
+
+    <p>
+        <a href="{% url 'inicio' %}">Volver al inicio</a>
+    </p>
+{% endblock %}

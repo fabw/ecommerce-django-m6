@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Panel administrativo{% endblock %}
+
+{% block content %}
+    <h2>Panel administrativo del e-commerce</h2>
+
+    <p>Bienvenido, <strong>{{ user.username }}</strong>.</p>
+
+    <p>Acceso autorizado correctamente.</p>
+
+    <p>
+        Esta sección representa un panel administrativo básico del e-commerce.
+        Solo los usuarios con permisos de administrador pueden acceder a esta página.
+    </p>
+
+    <ul>
+        <li>Gestión básica de productos</li>
+        <li>Revisión de usuarios registrados</li>
+        <li>Control interno del sistema</li>
+    </ul>
+{% endblock %}
